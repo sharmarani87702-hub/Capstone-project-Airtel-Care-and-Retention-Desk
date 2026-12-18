@@ -45,4 +45,3 @@ Requires Python 3.12 or newer. Run every command from the project folder, in thi
 
 **D-5.** (1) tenure_months (-0.43), contract_one-year (-0.43), contract_two-year (-0.56) and autopay (-0.41) are negative, so offering a one- or two-year contract with a discount and moving subscribers to autopay should lower churn. (2) usage_change_pct has the strongest coefficient (-0.94), so a fall in usage should trigger a retention call, and tickets_90d (+0.61) says to follow up proactively after repeated tickets. The coefficients show association, not cause: they do not prove that a contract offer or an autopay discount will itself reduce churn, and they are on standardised features, so they compare strength, not rupees.
 
-Part E was not completed.
